@@ -6,3 +6,4 @@
 * make sure that "External" listeners get the events only at super step by the order of the events.
 * Make sure that EffectFunction are called before the b-threads are advanced.
 * If two effect functions are relevant for one event - throw a runtime exception.
+* Add ContextChanged internal event (e.g., Cell is the same, but the piece in it - changed).
